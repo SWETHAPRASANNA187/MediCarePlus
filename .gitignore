@@ -1,0 +1,15 @@
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Windows
+Thumbs.db
+
+# macOS
+.DS_Store
+
+# Uploads (optional)
+uploads/*
+!uploads/.gitkeep
